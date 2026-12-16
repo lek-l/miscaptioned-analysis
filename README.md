@@ -1,6 +1,6 @@
 # Miscaptioned: Auditing Gender Skew in AI Training Captions
 
-**Live interactive tool:** https://caption-bias-visualizer.lovable.app  
+**Live interactive tool:** https://miscaptioned.lovable.app/  
 **Analysis Repository:** https://github.com/lek-l/miscaptioned-analysis
 
 > Do the captions used to train image AI describe women and men in each job the way the real workforce looks? This project measures the gap against US Bureau of Labor Statistics data, tests statistical significance, evaluates heuristic robustness, and models cost-optimal remediation.
